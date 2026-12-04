@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Captain Billy Bodden at Daybreak Tours in Oak Ridge, Roatán. Book your private island charter, mangrove tour, or nurse shark excursion today.">
+
+    <!-- Page Title -->
+    <title>Contact & Bookings | Daybreak Tours Roatán</title>
+
+    <!-- Favicon & Touch Icons -->
+    <link rel="icon" type="image/jpeg" href="day-break-logo.jpg">
+    <link rel="apple-touch-icon" href="day-break-logo.jpg">
+
+    <!-- Open Graph / Social Sharing Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://daybreaktours.surge.sh/contact.html">
+    <meta property="og:title" content="Contact Captain Billy | Daybreak Tours Roatán">
+    <meta property="og:description" content="Get in touch with Daybreak Tours to book your East End boat excursion in Oak Ridge, Roatán.">
+    <meta property="og:image" content="day-break-logo.jpg">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Contact Captain Billy | Daybreak Tours Roatán">
+    <meta name="twitter:description" content="Get in touch with Daybreak Tours to book your East End boat excursion in Oak Ridge, Roatán.">
+    <meta name="twitter:image" content="day-break-logo.jpg">
+
+    <style>
+        :root {
+            --brand-teal: #176B87;
+            --brand-dark-teal: #0A2639;
+            --brand-gold: #F89C40;
+            --brand-aqua: #64CCC5;
+            --brand-green: #378E44;
+            --brand-cream: #FAF5EF;
+            --whatsapp-green: #25D366;
+            
+            --text-color: #2D3748;
+            --light-bg: #F8FAFC;
+            --font-stack: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --nav-height: 110px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-stack);
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: #FFFFFF;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        h1, h2, h3 {
+            color: var(--brand-dark-teal);
+            line-height: 1.25;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header Navigation */
+        .site-header {
+            height: var(--nav-height);
+            background-color: var(--brand-cream);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+        }
+
+        .header-logo {
+            height: 90px;
+            width: auto;
+            display: block;
+            border-radius: 4px;
+        }
+
+        .nav-toggle {
+            display: block;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .hamburger {
+            display: block;
+            width: 26px;
+            height: 3px;
+            background-color: var(--brand-dark-teal);
+            position: relative;
+        }
+
+        .hamburger::before,
+        .hamburger::after {
+            content: '';
+            position: absolute;
+            width: 26px;
+            height: 3px;
+            background-color: var(--brand-dark-teal);
+            left: 0;
+        }
+
+        .hamburger::before { top: -8px; }
+        .hamburger::after { top: 8px; }
+
+        .nav-menu {
+            position: absolute;
+            top: var(--nav-height);
+            left: 0;
+            width: 100%;
+            background-color: var(--brand-cream);
+            display: none;
+            flex-direction: column;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+
+        .nav-menu.active {
+            display: flex;
+        }
+
+        .nav-menu ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nav-menu li a {
+            display: block;
+            padding: 1rem 1.5rem;
+            font-weight: 600;
+            color: var(--brand-dark-teal);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .nav-menu li a.active-link {
+            color: var(--brand-teal);
+        }
+
+        /* Hero Banner */
+        .page-hero {
+            background-size: cover;
+            background-position: center;
+            padding: 5.5rem 0;
+            text-align: center;
+            color: #FFFFFF;
+        }
+
+        .page-hero h1 {
+            color: #FFFFFF;
+            font-size: 2.75rem;
+            margin-bottom: 0.5rem;
+            font-weight: 800;
+        }
+
+        .page-hero p {
+            font-size: 1.2rem;
+            max-width: 650px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        .section {
+            padding: 4.5rem 0;
+        }
+
+        .bg-light {
+            background-color: var(--light-bg);
+        }
+
+        /* Contact Section Layout */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        /* Info Card */
+        .contact-info-card {
+            background: linear-gradient(135deg, var(--brand-dark-teal), var(--brand-teal));
+            color: #FFFFFF;
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(10, 38, 57, 0.15);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .contact-info-card h2 {
+            color: #FFFFFF;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info-card p {
+            color: rgba(255, 255, 255, 0.9);
+            font-size: 1.05rem;
+            margin-bottom: 2rem;
+            line-height: 1.6;
+        }
+
+        .info-item-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .info-icon {
+            font-size: 1.5rem;
+            background: rgba(255, 255, 255, 0.12);
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .info-text-label {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: var(--brand-aqua);
+            font-weight: 700;
+        }
+
+        .info-text-value {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #FFFFFF;
+        }
+
+        .whatsapp-badge-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background-color: var(--whatsapp-green);
+            color: #FFFFFF;
+            padding: 0.85rem 1.5rem;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.35);
+            transition: transform 0.25s, background-color 0.25s;
+            margin-top: 0.5rem;
+            width: fit-content;
+        }
+
+        .whatsapp-badge-btn:hover {
+            transform: translateY(-3px);
+            background-color: #1eb956;
+        }
+
+        .whatsapp-icon-svg {
+            width: 22px;
+            height: 22px;
+            fill: #FFFFFF;
+        }
+
+        /* Form Card */
+        .contact-form-card {
+            background-color: #FFFFFF;
+            border-radius: 16px;
+            padding: 2.5rem;
+            box-shadow: 0 10px 30px rgba(10, 38, 57, 0.08);
+            border: 1px solid rgba(23, 107, 135, 0.12);
+        }
+
+        .contact-form-card h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-form-card p {
+            color: #64748B;
+            margin-bottom: 1.75rem;
+            font-size: 0.95rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.25rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: var(--brand-dark-teal);
+            font-size: 0.95rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            border: 1px solid #CBD5E1;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--brand-teal);
+            box-shadow: 0 0 0 3px rgba(23, 107, 135, 0.15);
+        }
+
+        .btn-submit {
+            background-color: var(--brand-gold);
+            color: #FFFFFF;
+            width: 100%;
+            padding: 1rem;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1.05rem;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .btn-submit:hover {
+            background-color: #e58b32;
+            transform: translateY(-2px);
+        }
+
+        /* Map Section */
+        .map-section {
+            padding-bottom: 0;
+            background-color: #FFFFFF;
+        }
+
+        .map-wrapper {
+            width: 100%;
+            height: 420px;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(10, 38, 57, 0.1);
+            border: 1px solid rgba(23, 107, 135, 0.1);
+        }
+
+        .map-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--brand-dark-teal);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 2.5rem 0;
+            font-size: 0.9rem;
+            margin-top: 4.5rem;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .footer-content a {
+            color: var(--brand-aqua);
+            font-weight: 600;
+        }
+
+        /* Desktop Media Queries */
+        @media (min-width: 900px) {
+            .nav-toggle {
+                display: none;
+            }
+
+            .nav-menu {
+                position: static;
+                display: flex;
+                width: auto;
+                box-shadow: none;
+            }
+
+            .nav-menu ul {
+                flex-direction: row;
+                align-items: center;
+                gap: 0.5rem;
+            }
+
+            .nav-menu li a {
+                padding: 0.5rem 1rem;
+                border-bottom: none;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr 1.3fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-link">
+                <img src="day-break-logo.jpg" alt="Daybreak Tours Logo" class="header-logo">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="tours.html">Tours</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html" class="active-link">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="page-hero" style="background-image: linear-gradient(rgba(10, 38, 57, 0.65), rgba(10, 38, 57, 0.65)), url('mangrove-4.JPG');">
+        <div class="container">
+            <h1>Get In Touch With Us</h1>
+            <p>Ready to explore East End Roatán? Send us an inquiry or chat directly with Captain Billy.</p>
+        </div>
+    </section>
+
+    <!-- Main Contact & Booking Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="contact-grid">
+
+                <!-- Left Column: Captain Billy Contact Info -->
+                <div class="contact-info-card">
+                    <div>
+                        <h2>Contact Captain Billy</h2>
+                        <p>Have questions about private charters, departure times, or customized itineraries? Connect directly with Captain Billy Bodden!</p>
+
+                        <div class="info-item-list">
+                            <div class="info-item">
+                                <div class="info-icon">📍</div>
+                                <div>
+                                    <div class="info-text-label">Location</div>
+                                    <div class="info-text-value">Oak Ridge, Santos Guardiola, Roatán, Honduras</div>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">📞</div>
+                                <div>
+                                    <div class="info-text-label">Phone & Direct Call</div>
+                                    <div class="info-text-value"><a href="tel:+50433378056">(504) 3337-8056</a></div>
+                                </div>
+                            </div>
+
+                            <div class="info-item">
+                                <div class="info-icon">✉️</div>
+                                <div>
+                                    <div class="info-text-label">Email</div>
+                                    <div class="info-text-value"><a href="mailto:info@daybreaktours.com">info@daybreaktours.com</a></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Direct WhatsApp Callout Button -->
+                    <div>
+                        <div class="info-text-label" style="margin-bottom: 0.35rem;">Fastest Response</div>
+                        <a href="https://wa.me/50433378056?text=Hi%20Captain%20Billy,%20I'd%20like%20to%20inquire%20about%20a%20tour%20with%20Daybreak%20Tours!" target="_blank" rel="noopener noreferrer" class="whatsapp-badge-btn">
+                            <svg class="whatsapp-icon-svg" viewBox="0 0 24 24">
+                                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+                            </svg>
+                            Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Booking & Inquiry Form (Netlify Form Ready) -->
+<div class="contact-form-card">
+    <h2>Send Us a Message</h2>
+    <p>Fill out the form below and we will get back to you with rates and availability promptly.</p>
+
+    <form name="contact-inquiry" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="contact-inquiry">
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="contact-name">Full Name</label>
+                <input type="text" id="contact-name" name="name" class="form-control" placeholder="John Doe" required>
+            </div>
+            <div class="form-group">
+                <label for="contact-email">Email Address</label>
+                <input type="email" id="contact-email" name="email" class="form-control" placeholder="john@example.com" required>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="contact-phone">Phone / WhatsApp</label>
+                <input type="tel" id="contact-phone" name="phone" class="form-control" placeholder="+1 (555) 000-0000" required>
+            </div>
+            <div class="form-group">
+                <label for="tour-select">Preferred Tour Package</label>
+                <select id="tour-select" name="tour_package" class="form-control" required>
+                    <option value="" disabled selected>Select a Tour...</option>
+                    <option value="Complete East End Tour">Complete East End Tour ($100A / $75C)</option>
+                    <option value="Mangrove & Harbour Tour">Mangrove & Harbour Tour ($35A / $20C)</option>
+                    <option value="The Port Royal Experience">The Port Royal Experience ($350 Charter)</option>
+                    <option value="Personalized Experience">Personalized / Custom Charter</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="tour-date">Target Date</label>
+                <input type="date" id="tour-date" name="target_date" class="form-control" required>
+            </div>
+            <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+                <div>
+                    <label for="adults-count">Adults</label>
+                    <select id="adults-count" name="adults_count" class="form-control" required>
+                        <option value="0" selected>0</option>
+                        <option value="1">1</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="kids-count">Kids</label>
+                    <select id="kids-count" name="kids_count" class="form-control" required>
+                        <option value="0" selected>0</option>
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5</option>
+                        <option value="6">6</option>
+                        <option value="7">7</option>
+                        <option value="8">8</option>
+                        <option value="9">9</option>
+                        <option value="10">10</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="contact-message">Special Requests or Questions</label>
+            <textarea id="contact-message" name="message" rows="4" class="form-control" placeholder="Tell Captain Billy about your group, preferred schedule, or any special requests..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">Submit Booking Inquiry</button>
+    </form>
+</div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Google Map Section (Above Footer) -->
+    <section class="map-section">
+        <div class="container">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h2>Find Us in Oak Ridge, Roatán</h2>
+                <p style="color: #64748B;">Our boat launches directly out of historical Oak Ridge harbor in Santos Guardiola.</p>
+            </div>
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3844.755088219159!2d-86.3712866!3d16.3861214!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8f69f2139e802ee1%3A0x6b77cd5c8c2576b5!2sOak%20Ridge%2C%20Santos%20Guardiola%2C%20Roat%C3%A1n%2C%20Honduras!5e0!3m2!1sen!2shn!4v1716200000000!5m2!1sen!2shn" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Daybreak Tours Location Map"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Daybreak Tours. Oak Ridge, Santos Guardiola, Roatán, Honduras. All rights reserved.</p>
+            <p>Contact: <a href="https://wa.me/50433378056" target="_blank" rel="noopener noreferrer">(504) 3337-8056</a> | <a href="mailto:info@daybreaktours.com">info@daybreaktours.com</a></p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Navigation Mobile Toggle
+            const navToggle = document.getElementById('navToggle');
+            const navMenu = document.getElementById('navMenu');
+
+            if (navToggle && navMenu) {
+                navToggle.addEventListener('click', () => {
+                    navMenu.classList.toggle('active');
+                });
+
+                navMenu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        navMenu.classList.remove('active');
+                    });
+                });
+            }
+
+            // Footer Current Year
+            const yearSpan = document.getElementById('year');
+            if (yearSpan) {
+                yearSpan.textContent = new Date().getFullYear();
+            }
+        });
+    </script>
+</body>
+</html>

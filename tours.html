@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore boat tour options, custom photo sliders, and pricing with Daybreak Tours in Oak Ridge, Roatán. Swimming with nurse sharks, mangrove channel tours, and private charters.">
+
+    <!-- Page Title -->
+    <title>Excursion Packages & Pricing | Daybreak Tours Roatán</title>
+
+    <!-- Favicon & Touch Icons -->
+    <link rel="icon" type="image/jpeg" href="day-break-logo.jpg">
+    <link rel="apple-touch-icon" href="day-break-logo.jpg">
+
+    <!-- Open Graph / Social Sharing Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://daybreaktours.surge.sh/tours.html">
+    <meta property="og:title" content="Tour Packages & Rates | Daybreak Tours Roatán">
+    <meta property="og:description" content="Check out our East End boat tours, nurse shark snorkeling, and custom mangrove charters in Oak Ridge.">
+    <meta property="og:image" content="day-break-logo.jpg">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Tour Packages & Rates | Daybreak Tours Roatán">
+    <meta name="twitter:description" content="Check out our East End boat tours, nurse shark snorkeling, and custom mangrove charters in Oak Ridge.">
+    <meta name="twitter:image" content="day-break-logo.jpg">
+
+    <style>
+        :root {
+            --brand-teal: #176B87;
+            --brand-dark-teal: #0A2639;
+            --brand-gold: #F89C40;
+            --brand-aqua: #64CCC5;
+            --brand-green: #378E44;
+            --brand-cream: #FAF5EF;
+            --whatsapp-green: #25D366;
+            
+            --text-color: #2D3748;
+            --light-bg: #F8FAFC;
+            --font-stack: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --nav-height: 110px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-stack);
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: #FFFFFF;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        h1, h2, h3 {
+            color: var(--brand-dark-teal);
+            line-height: 1.25;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 2.25rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .section-subtitle {
+            color: #64748B;
+            font-size: 1.1rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header Navigation */
+        .site-header {
+            height: var(--nav-height);
+            background-color: var(--brand-cream);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+        }
+
+        .header-logo {
+            height: 90px;
+            width: auto;
+            display: block;
+            border-radius: 4px;
+        }
+
+        .nav-toggle {
+            display: block;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .hamburger {
+            display: block;
+            width: 26px;
+            height: 3px;
+            background-color: var(--brand-dark-teal);
+            position: relative;
+        }
+
+        .hamburger::before,
+        .hamburger::after {
+            content: '';
+            position: absolute;
+            width: 26px;
+            height: 3px;
+            background-color: var(--brand-dark-teal);
+            left: 0;
+        }
+
+        .hamburger::before { top: -8px; }
+        .hamburger::after { top: 8px; }
+
+        .nav-menu {
+            position: absolute;
+            top: var(--nav-height);
+            left: 0;
+            width: 100%;
+            background-color: var(--brand-cream);
+            display: none;
+            flex-direction: column;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+
+        .nav-menu.active {
+            display: flex;
+        }
+
+        .nav-menu ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nav-menu li a {
+            display: block;
+            padding: 1rem 1.5rem;
+            font-weight: 600;
+            color: var(--brand-dark-teal);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .nav-menu li a.active-link {
+            color: var(--brand-teal);
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 0.85rem 1.75rem;
+            border-radius: 8px;
+            font-weight: 700;
+            text-align: center;
+            border: none;
+            cursor: pointer;
+            transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(248, 156, 64, 0.35);
+        }
+
+        .btn-primary {
+            background-color: var(--brand-gold);
+            color: #FFFFFF;
+            width: 100%;
+        }
+
+        .btn-primary:hover {
+            background-color: #e58b32;
+        }
+
+        /* Hero Banner */
+        .page-hero {
+            background-size: cover;
+            background-position: center;
+            padding: 5.5rem 0;
+            text-align: center;
+            color: #FFFFFF;
+        }
+
+        .page-hero h1 {
+            color: #FFFFFF;
+            font-size: 2.75rem;
+            margin-bottom: 0.5rem;
+            font-weight: 800;
+        }
+
+        .page-hero p {
+            font-size: 1.2rem;
+            max-width: 650px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        .section {
+            padding: 4.5rem 0;
+        }
+
+        .bg-light {
+            background-color: var(--light-bg);
+        }
+
+        /* Modernized Tour Grid & Cards Layout */
+        .tours-detail-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+        }
+
+        .tour-detail-card {
+            background-color: #FFFFFF;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(10, 38, 57, 0.08);
+            display: flex;
+            flex-direction: column;
+            border: 1px solid rgba(23, 107, 135, 0.1);
+            position: relative;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .tour-detail-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 18px 40px rgba(10, 38, 57, 0.12);
+        }
+
+        /* Slider Styling */
+        .tour-slider-container {
+            width: 100%;
+            height: 280px;
+            position: relative;
+            overflow: hidden;
+            background-color: var(--brand-dark-teal);
+        }
+
+        .tour-slider-track {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.5s ease-in-out;
+        }
+
+        .tour-slide {
+            min-width: 100%;
+            height: 100%;
+        }
+
+        .tour-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .slider-btn {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(10, 38, 57, 0.65);
+            backdrop-filter: blur(4px);
+            color: #FFFFFF;
+            border: none;
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.1rem;
+            z-index: 10;
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .slider-btn:hover {
+            background: var(--brand-teal);
+            transform: translateY(-50%) scale(1.08);
+        }
+
+        .slider-btn.prev { left: 12px; }
+        .slider-btn.next { right: 12px; }
+
+        .slider-dots {
+            position: absolute;
+            bottom: 12px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 6px;
+            z-index: 10;
+            background: rgba(10, 38, 57, 0.4);
+            padding: 4px 10px;
+            border-radius: 20px;
+            backdrop-filter: blur(4px);
+        }
+
+        .dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.25s ease;
+        }
+
+        .dot.active {
+            background: var(--brand-gold);
+            width: 20px;
+            border-radius: 10px;
+        }
+
+        /* Floating Badge for Price */
+        .floating-price-badge {
+            position: absolute;
+            top: 16px;
+            right: 16px;
+            background: var(--brand-dark-teal);
+            color: #FFFFFF;
+            padding: 0.5rem 1rem;
+            border-radius: 30px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            z-index: 15;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+            border: 1px solid rgba(255,255,255,0.15);
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+        }
+
+        .floating-price-badge .price-highlight {
+            color: var(--brand-gold);
+            font-size: 1.1rem;
+            font-weight: 800;
+        }
+
+        /* Card Body & Typography */
+        .tour-detail-content {
+            padding: 2rem 1.75rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .tour-detail-header {
+            margin-bottom: 1rem;
+        }
+
+        .tour-detail-header h2 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: var(--brand-dark-teal);
+        }
+
+        .tour-description {
+            color: #4A5568;
+            margin-bottom: 1.5rem;
+            font-size: 0.98rem;
+            line-height: 1.6;
+        }
+
+        .tour-highlights-list {
+            list-style: none;
+            margin-bottom: 2rem;
+            display: flex;
+            flex-direction: column;
+            gap: 0.6rem;
+        }
+
+        .tour-highlights-list li {
+            position: relative;
+            padding-left: 1.75rem;
+            color: #2D3748;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .tour-highlights-list li::before {
+            content: "✦";
+            position: absolute;
+            left: 0;
+            color: var(--brand-teal);
+            font-weight: 800;
+            font-size: 0.85rem;
+        }
+
+        .tour-actions-row {
+            margin-top: auto;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--brand-dark-teal);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 2.5rem 0;
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .footer-content a {
+            color: var(--brand-aqua);
+            font-weight: 600;
+        }
+
+        /* Desktop Media Queries */
+        @media (min-width: 768px) {
+            .nav-toggle {
+                display: none;
+            }
+
+            .nav-menu {
+                position: static;
+                display: flex;
+                width: auto;
+                box-shadow: none;
+            }
+
+            .nav-menu ul {
+                flex-direction: row;
+                align-items: center;
+                gap: 0.5rem;
+            }
+
+            .nav-menu li a {
+                padding: 0.5rem 1rem;
+                border-bottom: none;
+            }
+
+            /* 2x2 Grid Layout for Distinct Visual Hierarchy */
+            .tours-detail-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-link">
+                <img src="day-break-logo.jpg" alt="Daybreak Tours Logo" class="header-logo">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="tours.html" class="active-link">Tours</a></li>
+                    <li><a href="reviews.html">Reviews</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="page-hero" style="background-image: linear-gradient(rgba(10, 38, 57, 0.65), rgba(10, 38, 57, 0.65)), url('east-shark-4.jpg');">
+        <div class="container">
+            <h1>Our Excursion Packages</h1>
+            <p>Unforgettable private and small-group boat trips in Oak Ridge, Santos Guardiola, Roatán.</p>
+        </div>
+    </section>
+
+    <!-- Tours List Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="tours-detail-grid">
+
+                <!-- Tour 1: Complete East End Tour -->
+                <article class="tour-detail-card">
+                    <div class="tour-slider-container" data-slider>
+                        <div class="floating-price-badge"><span class="price-highlight">$100</span> Adult / <span class="price-highlight">$75</span> Child</div>
+                        <div class="tour-slider-track">
+                            <div class="tour-slide"><img src="east-shark-5.jpg" alt="Nurse shark encounter" loading="lazy"></div>
+                            <div class="tour-slide"><img src="east-shark-6.jpg" alt="Swimming with nurse sharks" loading="lazy"></div>
+                            <div class="tour-slide"><img src="fish-crawl-2.jpg" alt="East end island stops" loading="lazy"></div>
+                            <div class="tour-slide"><img src="east-boat-3.jpg" alt="Cruising in Oak Ridge" loading="lazy"></div>
+                        </div>
+                        <button class="slider-btn prev" aria-label="Previous Slide">&#10094;</button>
+                        <button class="slider-btn next" aria-label="Next Slide">&#10095;</button>
+                        <div class="slider-dots"></div>
+                    </div>
+                    <div class="tour-detail-content">
+                        <div class="tour-detail-header">
+                            <h2>Complete East End Tour</h2>
+                        </div>
+                        <p class="tour-description">Our flagship island excursion! Experience everything East End Roatán has to offer—swim with nurse sharks, snorkel pristine reef gardens, wind through ancient mangrove tunnels, and explore historical stilt-house harbors.</p>
+                        <ul class="tour-highlights-list">
+                            <li>Nurse shark snorkeling experience</li>
+                            <li>Pristine coral reef snorkeling with gear included</li>
+                            <li>Guided boat trip through Jonesville Mangrove Tunnels</li>
+                            <li>Oak Ridge stilt-house & harbor sightseeing</li>
+                        </ul>
+                        <div class="tour-actions-row">
+                            <a href="contact.html" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tour 2: Mangrove & Harbour Tour -->
+                <article class="tour-detail-card">
+                    <div class="tour-slider-container" data-slider>
+                        <div class="floating-price-badge"><span class="price-highlight">$35</span> Adult / <span class="price-highlight">$20</span> Child</div>
+                        <div class="tour-slider-track">
+                            <div class="tour-slide"><img src="mangrove-1.jpg" alt="Mangrove Tunnels" loading="lazy"></div>
+                            <div class="tour-slide"><img src="mangrove-2.jpg" alt="Jonesville Mangrove Tunnels" loading="lazy"></div>
+                            <div class="tour-slide"><img src="east-boat-4.jpg" alt="Oak Ridge Harbor Cruise" loading="lazy"></div>
+                            <div class="tour-slide"><img src="mangrove-3.jpeg" alt="Shaded Eco Canals" loading="lazy"></div>
+                        </div>
+                        <button class="slider-btn prev" aria-label="Previous Slide">&#10094;</button>
+                        <button class="slider-btn next" aria-label="Next Slide">&#10095;</button>
+                        <div class="slider-dots"></div>
+                    </div>
+                    <div class="tour-detail-content">
+                        <div class="tour-detail-header">
+                            <h2>Mangrove & Harbour Tour</h2>
+                        </div>
+                        <p class="tour-description">A calm, scenic boat cruise through the protected water highways of Jonesville and Oak Ridge. Perfect for families, cruise passengers, and travelers seeking a peaceful look into local island heritage.</p>
+                        <ul class="tour-highlights-list">
+                            <li>Jonesville protected eco-mangrove channels</li>
+                            <li>Oak Ridge stilt-house community tour</li>
+                            <li>Native captain storytelling & culture</li>
+                            <li>Shaded, comfortable seating for all ages</li>
+                        </ul>
+                        <div class="tour-actions-row">
+                            <a href="contact.html" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tour 3: The Port Royal Experience -->
+                <article class="tour-detail-card">
+                    <div class="tour-slider-container" data-slider>
+                        <div class="floating-price-badge"><span class="price-highlight">$350</span> Flat Rate</div>
+                        <div class="tour-slider-track">
+                            <div class="tour-slide"><img src="port-royal-1.jpg" alt="Port Royal Bay" loading="lazy"></div>
+                            <div class="tour-slide"><img src="port-royal-2.jpg" alt="Historic Pirate Coves" loading="lazy"></div>
+                            <div class="tour-slide"><img src="east-boat-1.jpg" alt="Private Charter Excursion" loading="lazy"></div>
+                            <div class="tour-slide"><img src="east-boat-5.jpg" alt="Secluded East End Beaches" loading="lazy"></div>
+                        </div>
+                        <button class="slider-btn prev" aria-label="Previous Slide">&#10094;</button>
+                        <button class="slider-btn next" aria-label="Next Slide">&#10095;</button>
+                        <div class="slider-dots"></div>
+                    </div>
+                    <div class="tour-detail-content">
+                        <div class="tour-detail-header">
+                            <h2>The Port Royal Experience</h2>
+                        </div>
+                        <p class="tour-description">An exclusive private charter out to historical Port Royal and pristine eastern cays. Discover untouched pirate hideaways, swim in isolated clear bays, and relax completely on your own schedule.</p>
+                        <ul class="tour-highlights-list">
+                            <li>Private vessel charter for your group</li>
+                            <li>Visit pirate history sites & quiet beaches</li>
+                            <li>Flexible stop times & personalized route</li>
+                            <li>Ideal for families, couples, or private parties</li>
+                        </ul>
+                        <div class="tour-actions-row">
+                            <a href="contact.html" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Tour 4: Personalized Experience -->
+                <article class="tour-detail-card">
+                    <div class="tour-slider-container" data-slider>
+                        <div class="floating-price-badge"><span class="price-highlight">Varies</span> Custom</div>
+                        <div class="tour-slider-track">
+                            <div class="tour-slide"><img src="east-shark-5.jpg" alt="Custom Nurse Shark Stop" loading="lazy"></div>
+                            <div class="tour-slide"><img src="mangrove-2.jpg" alt="Custom Mangrove Stop" loading="lazy"></div>
+                            <div class="tour-slide"><img src="port-royal-1.jpg" alt="Custom Island Hideaways" loading="lazy"></div>
+                            <div class="tour-slide"><img src="mangrove-4.JPG" alt="Custom Boat Itinerary" loading="lazy"></div>
+                        </div>
+                        <button class="slider-btn prev" aria-label="Previous Slide">&#10094;</button>
+                        <button class="slider-btn next" aria-label="Next Slide">&#10095;</button>
+                        <div class="slider-dots"></div>
+                    </div>
+                    <div class="tour-detail-content">
+                        <div class="tour-detail-header">
+                            <h2>Personalized Experience</h2>
+                        </div>
+                        <p class="tour-description">Craft your dream day on the water! Combine snorkeling spots, mangrove runs, beach stops, and island dining into a tailor-made charter built entirely around your preferences.</p>
+                        <ul class="tour-highlights-list">
+                            <li>100% tailored itinerary & timing</li>
+                            <li>Mix & match any East End attractions</li>
+                            <li>Special occasions, fishing, or photography</li>
+                            <li>Direct consultation with Captain Billy</li>
+                        </ul>
+                        <div class="tour-actions-row">
+                            <a href="contact.html" class="btn btn-primary">Book Now</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Daybreak Tours. Oak Ridge, Santos Guardiola, Roatán, Honduras. All rights reserved.</p>
+            <p>Contact: <a href="tel:+50433378056">(504) 3337-8056</a> | <a href="mailto:info@daybreaktours.com">info@daybreaktours.com</a></p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Navigation Mobile Toggle
+            const navToggle = document.getElementById('navToggle');
+            const navMenu = document.getElementById('navMenu');
+
+            if (navToggle && navMenu) {
+                navToggle.addEventListener('click', () => {
+                    navMenu.classList.toggle('active');
+                });
+
+                navMenu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        navMenu.classList.remove('active');
+                    });
+                });
+            }
+
+            // Footer Current Year
+            const yearSpan = document.getElementById('year');
+            if (yearSpan) {
+                yearSpan.textContent = new Date().getFullYear();
+            }
+
+            // Auto-Sliding Carousels
+            const sliders = document.querySelectorAll('[data-slider]');
+            sliders.forEach(slider => {
+                const track = slider.querySelector('.tour-slider-track');
+                const slides = slider.querySelectorAll('.tour-slide');
+                const prevBtn = slider.querySelector('.slider-btn.prev');
+                const nextBtn = slider.querySelector('.slider-btn.next');
+                const dotsContainer = slider.querySelector('.slider-dots');
+
+                let currentIndex = 0;
+                const totalSlides = slides.length;
+                let autoSlideInterval;
+
+                // Create pagination dots
+                slides.forEach((_, index) => {
+                    const dot = document.createElement('div');
+                    dot.classList.add('dot');
+                    if (index === 0) dot.classList.add('active');
+                    dot.addEventListener('click', () => goToSlide(index));
+                    dotsContainer.appendChild(dot);
+                });
+
+                const dots = dotsContainer.querySelectorAll('.dot');
+
+                function updateSlider() {
+                    track.style.transform = `translateX(-${currentIndex * 100}%)`;
+                    dots.forEach((dot, index) => {
+                        dot.classList.toggle('active', index === currentIndex);
+                    });
+                }
+
+                function goToSlide(index) {
+                    currentIndex = index;
+                    updateSlider();
+                    resetTimer();
+                }
+
+                function nextSlide() {
+                    currentIndex = (currentIndex + 1) % totalSlides;
+                    updateSlider();
+                }
+
+                function prevSlide() {
+                    currentIndex = (currentIndex - 1 + totalSlides) % totalSlides;
+                    updateSlider();
+                }
+
+                function startTimer() {
+                    autoSlideInterval = setInterval(nextSlide, 4000);
+                }
+
+                function resetTimer() {
+                    clearInterval(autoSlideInterval);
+                    startTimer();
+                }
+
+                prevBtn.addEventListener('click', () => {
+                    prevSlide();
+                    resetTimer();
+                });
+
+                nextBtn.addEventListener('click', () => {
+                    nextSlide();
+                    resetTimer();
+                });
+
+                // Pause auto-sliding on hover
+                slider.addEventListener('mouseenter', () => clearInterval(autoSlideInterval));
+                slider.addEventListener('mouseleave', startTimer);
+
+                startTimer();
+            });
+        });
+    </script>
+</body>
+</html>

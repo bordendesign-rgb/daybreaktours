@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Read real guest experiences and submit your own review for Daybreak Tours in Oak Ridge, Roatán.">
+
+    <!-- Page Title -->
+    <title>Customer Reviews & Stories | Daybreak Tours Roatán</title>
+
+    <!-- Favicon & Touch Icons -->
+    <link rel="icon" type="image/jpeg" href="day-break-logo.jpg">
+    <link rel="apple-touch-icon" href="day-break-logo.jpg">
+
+    <!-- Open Graph / Social Sharing Meta Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://daybreaktours.surge.sh/reviews.html">
+    <meta property="og:title" content="Customer Reviews | Daybreak Tours Roatán">
+    <meta property="og:description" content="See what guests are saying about Captain Billy and Daybreak Tours in Oak Ridge, Roatán.">
+    <meta property="og:image" content="day-break-logo.jpg">
+
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Customer Reviews | Daybreak Tours Roatán">
+    <meta name="twitter:description" content="See what guests are saying about Captain Billy and Daybreak Tours in Oak Ridge, Roatán.">
+    <meta name="twitter:image" content="day-break-logo.jpg">
+
+    <style>
+        :root {
+            --brand-teal: #176B87;
+            --brand-dark-teal: #0A2639;
+            --brand-gold: #F89C40;
+            --brand-aqua: #64CCC5;
+            --brand-green: #378E44;
+            --brand-cream: #FAF5EF;
+            --whatsapp-green: #25D366;
+            
+            --text-color: #2D3748;
+            --light-bg: #F8FAFC;
+            --font-stack: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            --nav-height: 110px;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+        }
+
+        body {
+            font-family: var(--font-stack);
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: #FFFFFF;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1140px;
+            margin: 0 auto;
+        }
+
+        h1, h2, h3 {
+            color: var(--brand-dark-teal);
+            line-height: 1.25;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header Navigation */
+        .site-header {
+            height: var(--nav-height);
+            background-color: var(--brand-cream);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 100%;
+        }
+
+        .header-logo {
+            height: 90px;
+            width: auto;
+            display: block;
+            border-radius: 4px;
+        }
+
+        .nav-toggle {
+            display: block;
+            background: none;
+            border: none;
+            cursor: pointer;
+            padding: 0.5rem;
+        }
+
+        .hamburger {
+            display: block;
+            width: 26px;
+            height: 3px;
+            background-color: var(--brand-dark-teal);
+            position: relative;
+        }
+
+        .hamburger::before,
+        .hamburger::after {
+            content: '';
+            position: absolute;
+            width: 26px;
+            height: 3px;
+            background-color: var(--brand-dark-teal);
+            left: 0;
+        }
+
+        .hamburger::before { top: -8px; }
+        .hamburger::after { top: 8px; }
+
+        .nav-menu {
+            position: absolute;
+            top: var(--nav-height);
+            left: 0;
+            width: 100%;
+            background-color: var(--brand-cream);
+            display: none;
+            flex-direction: column;
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+
+        .nav-menu.active {
+            display: flex;
+        }
+
+        .nav-menu ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nav-menu li a {
+            display: block;
+            padding: 1rem 1.5rem;
+            font-weight: 600;
+            color: var(--brand-dark-teal);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .nav-menu li a.active-link {
+            color: var(--brand-teal);
+        }
+
+        /* Hero Banner */
+        .page-hero {
+            background-size: cover;
+            background-position: center;
+            padding: 5.5rem 0;
+            text-align: center;
+            color: #FFFFFF;
+        }
+
+        .page-hero h1 {
+            color: #FFFFFF;
+            font-size: 2.75rem;
+            margin-bottom: 0.5rem;
+            font-weight: 800;
+        }
+
+        .page-hero p {
+            font-size: 1.2rem;
+            max-width: 650px;
+            margin: 0 auto;
+            opacity: 0.95;
+        }
+
+        .section {
+            padding: 4.5rem 0;
+        }
+
+        .bg-light {
+            background-color: var(--light-bg);
+        }
+
+        /* Review Section Grid Layout */
+        .reviews-main-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 3rem;
+        }
+
+        /* Review Form Styling */
+        .review-form-card {
+            background-color: #FFFFFF;
+            border-radius: 16px;
+            padding: 2.25rem;
+            box-shadow: 0 10px 30px rgba(10, 38, 57, 0.08);
+            border: 1px solid rgba(23, 107, 135, 0.12);
+        }
+
+        .review-form-card h2 {
+            font-size: 1.75rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .review-form-card p {
+            color: #64748B;
+            margin-bottom: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.25rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+            color: var(--brand-dark-teal);
+            font-size: 0.95rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 0.85rem 1rem;
+            border: 1px solid #CBD5E1;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--brand-teal);
+            box-shadow: 0 0 0 3px rgba(23, 107, 135, 0.15);
+        }
+
+        /* Interactive Star Rating Inputs */
+        .star-rating-input {
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: flex-end;
+            gap: 0.25rem;
+        }
+
+        .star-rating-input input {
+            display: none;
+        }
+
+        .star-rating-input label {
+            font-size: 2rem;
+            color: #CBD5E1;
+            cursor: pointer;
+            transition: color 0.2s;
+            margin-bottom: 0;
+        }
+
+        .star-rating-input input:checked ~ label,
+        .star-rating-input label:hover,
+        .star-rating-input label:hover ~ label {
+            color: var(--brand-gold);
+        }
+
+        /* File Upload Area */
+        .file-upload-box {
+            border: 2px dashed #CBD5E1;
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+            background-color: #F8FAFC;
+            cursor: pointer;
+            transition: border-color 0.2s, background-color 0.2s;
+            position: relative;
+        }
+
+        .file-upload-box:hover {
+            border-color: var(--brand-teal);
+            background-color: #F1F5F9;
+        }
+
+        .file-upload-box input[type="file"] {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            cursor: pointer;
+        }
+
+        .file-upload-label {
+            font-weight: 600;
+            color: var(--brand-teal);
+            display: block;
+        }
+
+        .file-upload-sub {
+            font-size: 0.85rem;
+            color: #64748B;
+            margin-top: 0.25rem;
+        }
+
+        /* Submit Button */
+        .btn-submit {
+            background-color: var(--brand-gold);
+            color: #FFFFFF;
+            width: 100%;
+            padding: 0.95rem;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 1rem;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .btn-submit:hover {
+            background-color: #e58b32;
+            transform: translateY(-2px);
+        }
+
+        /* Display Reviews Feed */
+        .reviews-feed {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+        }
+
+        .review-card {
+            background-color: #FFFFFF;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(10, 38, 57, 0.08);
+            border: 1px solid rgba(23, 107, 135, 0.1);
+            display: flex;
+            flex-direction: column;
+        }
+
+        .review-img {
+            width: 100%;
+            height: 260px;
+            overflow: hidden;
+            background-color: var(--brand-dark-teal);
+        }
+
+        .review-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .review-body {
+            padding: 1.75rem;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 0.75rem;
+        }
+
+        .reviewer-name {
+            font-weight: 700;
+            font-size: 1.15rem;
+            color: var(--brand-dark-teal);
+        }
+
+        .review-stars {
+            color: var(--brand-gold);
+            font-size: 1.1rem;
+            letter-spacing: 2px;
+        }
+
+        .review-subject {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--brand-teal);
+            margin-bottom: 0.5rem;
+        }
+
+        .review-text {
+            color: #4A5568;
+            font-size: 0.98rem;
+            line-height: 1.65;
+        }
+
+        /* Footer */
+        .site-footer {
+            background-color: var(--brand-dark-teal);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 2.5rem 0;
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+            align-items: center;
+        }
+
+        .footer-content a {
+            color: var(--brand-aqua);
+            font-weight: 600;
+        }
+
+        /* Desktop Media Queries */
+        @media (min-width: 900px) {
+            .nav-toggle {
+                display: none;
+            }
+
+            .nav-menu {
+                position: static;
+                display: flex;
+                width: auto;
+                box-shadow: none;
+            }
+
+            .nav-menu ul {
+                flex-direction: row;
+                align-items: center;
+                gap: 0.5rem;
+            }
+
+            .nav-menu li a {
+                padding: 0.5rem 1rem;
+                border-bottom: none;
+            }
+
+            .reviews-main-grid {
+                grid-template-columns: 1fr 1.2fr;
+                align-items: start;
+            }
+
+            .review-card {
+                flex-direction: row;
+            }
+
+            .review-img {
+                width: 40%;
+                height: auto;
+                min-height: 220px;
+            }
+
+            .review-body {
+                width: 60%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-link">
+                <img src="day-break-logo.jpg" alt="Daybreak Tours Logo" class="header-logo">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="tours.html">Tours</a></li>
+                    <li><a href="reviews.html" class="active-link">Reviews</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="page-hero" style="background-image: linear-gradient(rgba(10, 38, 57, 0.65), rgba(10, 38, 57, 0.65)), url('port-royal-1.jpg');">
+        <div class="container">
+            <h1>Guest Stories & Reviews</h1>
+            <p>Read experiences from past adventurers and share your own memories with Captain Billy.</p>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="reviews-main-grid">
+
+                <!-- Submit Review Form Block (Netlify Forms Ready) -->
+                <div class="review-form-card">
+                    <h2>Leave a Review</h2>
+                    <p>Did you tour with us recently? Tell us about your excursion on the water!</p>
+
+                    <form name="tour-reviews" method="POST" data-netlify="true" enctype="multipart/form-data">
+                        <input type="hidden" name="form-name" value="tour-reviews">
+
+                        <div class="form-group">
+                            <label for="reviewer-name">Your Name</label>
+                            <input type="text" id="reviewer-name" name="name" class="form-control" placeholder="e.g. Sarah Jenkins" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Rating</label>
+                            <div class="star-rating-input">
+                                <input type="radio" id="star5" name="rating" value="5" required>
+                                <label for="star5" title="5 stars">&#9733;</label>
+                                <input type="radio" id="star4" name="rating" value="4">
+                                <label for="star4" title="4 stars">&#9733;</label>
+                                <input type="radio" id="star3" name="rating" value="3">
+                                <label for="star3" title="3 stars">&#9733;</label>
+                                <input type="radio" id="star2" name="rating" value="2">
+                                <label for="star2" title="2 stars">&#9733;</label>
+                                <input type="radio" id="star1" name="rating" value="1">
+                                <label for="star1" title="1 star">&#9733;</label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="review-subject">Subject / Excursion Name</label>
+                            <input type="text" id="review-subject" name="subject" class="form-control" placeholder="e.g. Highlight of our Roatán vacation!" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Upload Your Memory</label>
+                            <div class="file-upload-box">
+                                <input type="file" name="photo" id="photo-upload" accept="image/*">
+                                <span class="file-upload-label" id="file-label-text">📷 Choose an Image File</span>
+                                <span class="file-upload-sub">Supports JPG, PNG, WEBP, and all image formats</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="review-message">Your Review</label>
+                            <textarea id="review-message" name="review" rows="5" class="form-control" placeholder="Share details of your experience with Captain Billy..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Submit Review</button>
+                    </form>
+                </div>
+
+                <!-- Display Reviews Feed -->
+                <div class="reviews-feed">
+
+                    <!-- Review 1 -->
+                    <article class="review-card">
+                        <div class="review-img">
+                            <img src="east-shark-5.jpg" alt="Mike Johnson Tour Memory" loading="lazy">
+                        </div>
+                        <div class="review-body">
+                            <div class="review-header">
+                                <span class="reviewer-name">Mike Johnson</span>
+                                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                            </div>
+                            <h3 class="review-subject">Unforgettable Shark & Reef Experience!</h3>
+                            <p class="review-text">Captain Billy made our trip to Roatán unforgettable. Swimming with the nurse sharks was incredible, and his knowledge of the East End mangrove channels gave us a view of the island most tourists miss completely. Highly recommended!</p>
+                        </div>
+                    </article>
+
+                    <!-- Review 2 -->
+                    <article class="review-card">
+                        <div class="review-img">
+                            <img src="review-2.JPG" alt="Kim Erickson Tour Memory" loading="lazy">
+                        </div>
+                        <div class="review-body">
+                            <div class="review-header">
+                                <span class="reviewer-name">Kim Erickson</span>
+                                <span class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                            </div>
+                            <h3 class="review-subject">Best Day of Our Cruise Trip!</h3>
+                            <p class="review-text">We booked a private mangrove and harbor tour with Billy while in port, and it was the best decision we made all week. Peaceful, authentic, and Billy's hospitality is second to none. We will definitely be back!</p>
+                        </div>
+                    </article>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Daybreak Tours. Oak Ridge, Santos Guardiola, Roatán, Honduras. All rights reserved.</p>
+            <p>Contact: <a href="tel:+50433378056">(504) 3337-8056</a> | <a href="mailto:info@daybreaktours.com">info@daybreaktours.com</a></p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Navigation Mobile Toggle
+            const navToggle = document.getElementById('navToggle');
+            const navMenu = document.getElementById('navMenu');
+
+            if (navToggle && navMenu) {
+                navToggle.addEventListener('click', () => {
+                    navMenu.classList.toggle('active');
+                });
+
+                navMenu.querySelectorAll('a').forEach(link => {
+                    link.addEventListener('click', () => {
+                        navMenu.classList.remove('active');
+                    });
+                });
+            }
+
+            // Footer Current Year
+            const yearSpan = document.getElementById('year');
+            if (yearSpan) {
+                yearSpan.textContent = new Date().getFullYear();
+            }
+
+            // File upload UI feedback
+            const fileInput = document.getElementById('photo-upload');
+            const fileLabelText = document.getElementById('file-label-text');
+
+            if (fileInput && fileLabelText) {
+                fileInput.addEventListener('change', (e) => {
+                    if (e.target.files && e.target.files.length > 0) {
+                        fileLabelText.textContent = `Selected: ${e.target.files[0].name}`;
+                    } else {
+                        fileLabelText.textContent = '📷 Choose an Image File';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
