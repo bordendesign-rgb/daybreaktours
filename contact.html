@@ -506,6 +506,17 @@
                                 </div>
                             </div>
                         </div>
+
+                        <!-- What's Included Box -->
+                        <div style="background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(100, 204, 197, 0.25); border-radius: 12px; padding: 1.25rem 1.4rem; margin-bottom: 2rem;">
+                            <div class="info-text-label" style="margin-bottom: 0.75rem;">What's Included & Good to Know</div>
+                            <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.65rem; font-size: 0.95rem; color: rgba(255, 255, 255, 0.92);">
+                                <li><span style="color: var(--brand-aqua); font-weight: 700; margin-right: 0.5rem;">✓</span>Snorkel gear & life vests included</li>
+                                <li><span style="color: var(--brand-aqua); font-weight: 700; margin-right: 0.5rem;">✓</span>Insured & licensed local vessel</li>
+                                <li><span style="color: var(--brand-aqua); font-weight: 700; margin-right: 0.5rem;">✓</span>Guaranteed on-time cruise ship return</li>
+                                <li><span style="color: var(--brand-aqua); font-weight: 700; margin-right: 0.5rem;">✓</span>Private & small-group custom pacing</li>
+                            </ul>
+                        </div>
                     </div>
 
                     <!-- Direct WhatsApp Callout Button -->
@@ -539,60 +550,75 @@
             </div>
         </div>
 
+        <div class="form-group">
+            <label for="tour-select">Preferred Tour Package</label>
+            <select id="tour-select" name="tour_package" class="form-control" required>
+                <option value="" disabled selected>Select a Tour...</option>
+                <option value="Complete East End Tour">Complete East End Tour ($100A / $75C)</option>
+                <option value="Mangrove & Harbour Tour">Mangrove & Harbour Tour ($35A / $20C)</option>
+                <option value="The Port Royal Experience">The Port Royal Experience ($350 Charter)</option>
+                <option value="Personalized Experience">Personalized / Custom Charter</option>
+            </select>
+        </div>
+
         <div class="form-row">
             <div class="form-group">
                 <label for="contact-phone">Phone / WhatsApp</label>
                 <input type="tel" id="contact-phone" name="phone" class="form-control" placeholder="+1 (555) 000-0000" required>
             </div>
             <div class="form-group">
-                <label for="tour-select">Preferred Tour Package</label>
-                <select id="tour-select" name="tour_package" class="form-control" required>
-                    <option value="" disabled selected>Select a Tour...</option>
-                    <option value="Complete East End Tour">Complete East End Tour ($100A / $75C)</option>
-                    <option value="Mangrove & Harbour Tour">Mangrove & Harbour Tour ($35A / $20C)</option>
-                    <option value="The Port Royal Experience">The Port Royal Experience ($350 Charter)</option>
-                    <option value="Personalized Experience">Personalized / Custom Charter</option>
+                <label for="tour-date">Target Date</label>
+                <input type="date" id="tour-date" name="target_date" class="form-control" required>
+            </div>
+        </div>
+
+        <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
+            <div>
+                <label for="adults-count">Adults</label>
+                <select id="adults-count" name="adults_count" class="form-control" required>
+                    <option value="0" selected>0</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </div>
+            <div>
+                <label for="kids-count">Kids</label>
+                <select id="kids-count" name="kids_count" class="form-control" required>
+                    <option value="0" selected>0</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
                 </select>
             </div>
         </div>
 
         <div class="form-row">
             <div class="form-group">
-                <label for="tour-date">Target Date</label>
-                <input type="date" id="tour-date" name="target_date" class="form-control" required>
+                <label for="arrival-stay">Cruise Ship, Flight, or Hotel</label>
+                <input type="text" id="arrival-stay" name="arrival_stay" class="form-control" placeholder="e.g., Ship Name, Flight #, Hotel" required>
             </div>
-            <div class="form-group" style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem;">
-                <div>
-                    <label for="adults-count">Adults</label>
-                    <select id="adults-count" name="adults_count" class="form-control" required>
-                        <option value="0" selected>0</option>
-                        <option value="1">1</option>
-                        <option value="3">3</option>
-                        <option value="4">4</option>
-                        <option value="5">5</option>
-                        <option value="6">6</option>
-                        <option value="7">7</option>
-                        <option value="8">8</option>
-                        <option value="9">9</option>
-                        <option value="10">10</option>
-                    </select>
-                </div>
-                <div>
-                    <label for="kids-count">Kids</label>
-                    <select id="kids-count" name="kids_count" class="form-control" required>
-                        <option value="0" selected>0</option>
-                        <option value="1">1</option>
-                        <option value="2">2</option>
-                        <option value="3">3</option>
-                        <option value="4">4</option>
-                        <option value="5">5</option>
-                        <option value="6">6</option>
-                        <option value="7">7</option>
-                        <option value="8">8</option>
-                        <option value="9">9</option>
-                        <option value="10">10</option>
-                    </select>
-                </div>
+            <div class="form-group">
+                <label for="pickup-needed">Transportation / Pickup Needed?</label>
+                <select id="pickup-needed" name="pickup_needed" class="form-control" required>
+                    <option value="" disabled selected>Select an option...</option>
+                    <option value="Yes - Pickup Needed">Yes, I need pickup</option>
+                    <option value="No - Self Arrival">No, we have our own ride</option>
+                </select>
             </div>
         </div>
 
@@ -625,7 +651,7 @@
     <!-- Footer -->
     <footer class="site-footer">
         <div class="container footer-content">
-            <p>&copy; <span id="year"></span> Daybreak Tours. Oak Ridge, Santos Guardiola, Roatán, Honduras. All rights reserved.</p>
+            <p>© <span id="year"></span> Daybreak Tours. Oak Ridge, Santos Guardiola, Roatán, Honduras. All rights reserved.</p>
             <p>Contact: <a href="https://wa.me/50433378056" target="_blank" rel="noopener noreferrer">(504) 3337-8056</a> | <a href="mailto:info@daybreaktours.com">info@daybreaktours.com</a></p>
         </div>
     </footer>
@@ -652,6 +678,19 @@
             const yearSpan = document.getElementById('year');
             if (yearSpan) {
                 yearSpan.textContent = new Date().getFullYear();
+            }
+
+            // Pre-select tour from URL query parameter (?tour=...)
+            const params = new URLSearchParams(window.location.search);
+            const selectedTour = params.get('tour');
+            const tourSelect = document.getElementById('tour-select');
+            if (selectedTour && tourSelect) {
+                const matchingOption = Array.from(tourSelect.options).find(
+                    option => option.value === selectedTour
+                );
+                if (matchingOption) {
+                    tourSelect.value = selectedTour;
+                }
             }
         });
     </script>
